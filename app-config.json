@@ -19,7 +19,10 @@
           "keyPath": "id",
           "autoIncrement": true,
           "indexes": [
-            { "name": "name", "keyPath": "name" }
+            {
+              "name": "name",
+              "keyPath": "name"
+            }
           ]
         },
         {
@@ -27,8 +30,14 @@
           "keyPath": "id",
           "autoIncrement": true,
           "indexes": [
-            { "name": "habitId", "keyPath": "habitId" },
-            { "name": "dateISO", "keyPath": "dateISO" }
+            {
+              "name": "habitId",
+              "keyPath": "habitId"
+            },
+            {
+              "name": "dateISO",
+              "keyPath": "dateISO"
+            }
           ]
         }
       ]
@@ -36,9 +45,21 @@
     "settings": {
       "storageKey": "habitloop_ai_key",
       "providers": [
-        { "id": "gemini", "label": "Gemini", "supported": true },
-        { "id": "openai", "label": "OpenAI", "supported": false },
-        { "id": "anthropic", "label": "Anthropic", "supported": false }
+        {
+          "id": "gemini",
+          "label": "Gemini",
+          "supported": true
+        },
+        {
+          "id": "openai",
+          "label": "OpenAI",
+          "supported": false
+        },
+        {
+          "id": "anthropic",
+          "label": "Anthropic",
+          "supported": false
+        }
       ]
     },
     "limit": {
@@ -50,7 +71,11 @@
     }
   },
   "ai": {
-    "required": ["summary", "atRisk", "suggestions"],
+    "required": [
+      "summary",
+      "atRisk",
+      "suggestions"
+    ],
     "prompt": "You are a habit tracking assistant. Based on the habit and check-in records below, write a short weekly insight: what is going well, which habits look likely to break their streak, and two or three concrete suggestions. Use only the records provided; do not invent records and do not give medical or therapeutic advice. Respond with JSON only: {\"summary\":\"2-4 sentences\",\"atRisk\":[\"habit name with reason\"],\"suggestions\":[\"suggestion 1\",\"suggestion 2\"]}. Return JSON only.",
     "mock": {
       "summary": "Weekly insight generated from your own check-in records (demo). It reflects daily check-ins only and is not medical or therapeutic advice.",
@@ -65,7 +90,7 @@
   },
   "vendorFsrs": false,
   "vendorPdfjs": false,
-  "buyoutLink": "",
+  "buyoutLink": "https://snapmark-t3-checkout.pages.dev/?priceId=pri_01m9yqfbxv6e0jzbhm3ra6mqt9",
   "proKey": "habitloop",
   "proPrice": "14.99",
   "about": {
