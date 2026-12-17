@@ -112,7 +112,7 @@ export function makeHabitloop(config, ctx) {
     const done = new Set((await habitCheckins(habitId)).filter((c) => c.done).map((c) => c.dateISO));
     const longest = longestStreak(done);
     let cur = 0;
-    const start = dayOffset(done.has(isoDay(dayOffset(0))) ? 0 : -1);
+    const start = done.has(isoDay(dayOffset(0))) ? 0 : -1;
     for (let d = start; d >= -4000; d--) {
       const iso = isoDay(dayOffset(d));
       if (done.has(iso)) { cur++; continue; }
